@@ -1,0 +1,6 @@
+* 再帰でフィボナッチ。文が失敗すると、次の行へ進む
+        DEFINE('FIB(N)')                :(MAIN)
+FIB     FIB = LT(N, 2) N                :S(RETURN)
+        FIB = FIB(N - 1) + FIB(N - 2)   :(RETURN)
+MAIN    OUTPUT = 'FIB(10) = ' FIB(10)
+END

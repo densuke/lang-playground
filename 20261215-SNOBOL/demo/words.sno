@@ -1,0 +1,11 @@
+* 単語を数える。TABLE は連想配列、SORT で並べる
+        WORD = SPAN(&LCASE)
+        COUNT = TABLE()
+LOOP    LINE = INPUT                    :F(REPORT)
+SCAN    LINE BREAK(&LCASE) WORD . W =   :F(LOOP)
+        COUNT<W> = COUNT<W> + 1         :(SCAN)
+REPORT  ITEMS = SORT(COUNT)
+        I = 1
+SHOW    OUTPUT = ITEMS<I,1> ' ' ITEMS<I,2>      :F(END)
+        I = I + 1                       :(SHOW)
+END

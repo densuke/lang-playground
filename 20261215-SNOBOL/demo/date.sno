@@ -1,0 +1,10 @@
+* パターンは値。部品を作って、つなげて、取り出す
+        NUM = SPAN('0123456789')
+        DATE = NUM . YEAR '-' NUM . MONTH '-' NUM . DAY
+        TEXT = 'CSNOBOL4 2.3.5 is out on 2026-10-18.'
+        TEXT ? DATE                     :F(NOMATCH)
+        OUTPUT = 'year  = ' YEAR
+        OUTPUT = 'month = ' MONTH
+        OUTPUT = 'day   = ' DAY         :(END)
+NOMATCH OUTPUT = 'no date'
+END
