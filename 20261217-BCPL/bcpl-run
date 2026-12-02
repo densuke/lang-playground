@@ -1,0 +1,15 @@
+#!/bin/sh
+# BCPL のソースを 1 本コンパイルして動かす。cintsys の起動表示と対話の表示を省いて、プログラムの出力だけ見せる。
+# 使い方: bcpl-run hello.b
+set -u
+src=${1:?使い方: bcpl-run hello.b}
+name=$(basename "$src" .b)
+mkdir -p /tmp/cin
+log=$(cintsys -c "bcpl $src to /tmp/cin/$name" </dev/null 2>&1)
+case $log in
+*"Code size"*) ;;
+*) printf '%s\n' "$log" >&2; exit 1 ;;
+esac
+cintsys -c "/tmp/cin/$name" </dev/null 2>&1 \
+    | tr -d "\r" | sed -e '/^BCPL .*Cintcode System/d' -e '/^See doc\/README/d' -e '/^Estimated .*Cintcode/d' \
+          -e '/^0\.[0-9]*> *$/d' -e 's/^0\.[0-9]*> //' -e '/^$/d'

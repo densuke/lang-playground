@@ -1,0 +1,10 @@
+* 文法がそのままパターンになる。*EXPR で自分を後から呼ぶ
+        NUM = SPAN('0123456789')
+        FACTOR = NUM | '(' *EXPR ')'
+        TERM = FACTOR ARBNO(('*' | '/') FACTOR)
+        EXPR = TERM ARBNO(('+' | '-') TERM)
+LOOP    LINE = INPUT                    :F(END)
+        LINE ? POS(0) EXPR RPOS(0)      :S(OK)F(BAD)
+OK      OUTPUT = LINE '   正しい式'      :(LOOP)
+BAD     OUTPUT = LINE '   式ではない'    :(LOOP)
+END
