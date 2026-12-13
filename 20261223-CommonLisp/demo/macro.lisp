@@ -1,0 +1,10 @@
+(defmacro while (test &body body)
+  `(loop (unless ,test (return))
+         ,@body))
+
+(pprint (macroexpand-1 '(while (< i 3) (incf i))))
+(terpri)
+(let ((i 0))
+  (while (< i 3)
+    (format t "i = ~d~%" i)
+    (incf i)))
