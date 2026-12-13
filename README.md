@@ -147,8 +147,8 @@ cd lang-playground/20260924-Oberon
 | 2026-12-21 | SQL | [20261221-SQL](20261221-SQL) |
 | 2026-12-22 | APL | [20261222-APL](20261222-APL) |
 | 2026-12-23 | Common Lisp | [20261223-CommonLisp](20261223-CommonLisp) |
-| 2026-12-12 | Pony | [20261224-Pony](20261224-Pony) |
-| 2026-12-12 | Whitespace | [20261225-Whitespace](20261225-Whitespace) |
+| 2026-12-24 | Pony | [20261224-Pony](20261224-Pony) |
+| 2026-12-25 | Whitespace | [20261225-Whitespace](20261225-Whitespace) |
 <!-- langs:end -->
 
 ## ディレクトリの中身
