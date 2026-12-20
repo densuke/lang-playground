@@ -1,0 +1,13 @@
+data tree alpha == leaf ++ node (tree alpha # alpha # tree alpha);
+dec insert : num # tree num -> tree num;
+--- insert (n, leaf) <= node (leaf, n, leaf);
+--- insert (n, node (l, m, r)) <=
+      if n < m then node (insert (n, l), m, r)
+      else node (l, m, insert (n, r));
+dec flatten : tree alpha -> list alpha;
+--- flatten leaf <= [];
+--- flatten (node (l, n, r)) <= flatten l <> (n :: flatten r);
+dec build : list num -> tree num;
+--- build [] <= leaf;
+--- build (x :: xs) <= insert (x, build xs);
+flatten (build [3, 1, 4, 1, 5, 9, 2, 6]);

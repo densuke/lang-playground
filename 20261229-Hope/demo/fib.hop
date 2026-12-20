@@ -1,0 +1,7 @@
+! fib.hop
+dec fib : num -> num;
+--- fib 0 <= 0;
+--- fib 1 <= 1;
+--- fib (n+2) <= fib (n+1) + fib n;
+
+fib 10;

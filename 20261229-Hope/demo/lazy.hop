@@ -1,0 +1,5 @@
+! lazy.hop
+uses list;
+dec from : num -> list num;
+--- from n <= n :: from (n + 1);
+front (5, from 1);
