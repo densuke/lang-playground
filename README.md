@@ -149,6 +149,10 @@ cd lang-playground/20260924-Oberon
 | 2026-12-23 | Common Lisp | [20261223-CommonLisp](20261223-CommonLisp) |
 | 2026-12-24 | Pony | [20261224-Pony](20261224-Pony) |
 | 2026-12-25 | Whitespace | [20261225-Whitespace](20261225-Whitespace) |
+| 2026-12-28 | Visual Basic (VB.NET) | [20261228-Visual_Basic](20261228-Visual_Basic) |
+| 2026-12-29 | Hope | [20261229-Hope](20261229-Hope) |
+| 2026-12-30 | MATLAB (GNU Octave) | [20261230-MATLAB](20261230-MATLAB) |
+| 2026-12-31 | sed | [20261231-sed](20261231-sed) |
 <!-- langs:end -->
 
 ## ディレクトリの中身
